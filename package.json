@@ -1,0 +1,33 @@
+{
+  "name": "p2p3-poker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun run server.ts",
+    "build": "next build",
+    "start": "NODE_ENV=production bun run server.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.33",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "bigint-crypto-utils": "^3.3.0",
+    "ws": "^8.18.3",
+    "zod": "^3.25.76",
+    "zustand": "^4.5.7",
+    "@headlessui/react": "^1.7.19"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3",
+    "tailwindcss": "^3.4.18",
+    "postcss": "^8.5.6",
+    "autoprefixer": "^10.4.22",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.33"
+  }
+}
